@@ -4,6 +4,8 @@ A WoW Forever addon that saves your chat setup as a named profile and shares it 
 
 ChatProfiles works on the standard chat window, using the same settings as the game's chat menus. Chat addons that restyle that window should keep working. Addons that replace it with their own window aren't supported.
 
+![The ChatProfiles panel in the game's AddOns options](docs/panel.png)
+
 ## Installing
 
 - **WowUp:** choose "Install from URL" and paste this repository's link. WowUp keeps it up to date.
